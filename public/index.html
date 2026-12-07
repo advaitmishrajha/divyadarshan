@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DivyaDarshan</title><meta name="description" content="Darshan from Hindu shrines across India">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path fill='%23b4231a' d='M5 32V16a11 11 0 0 1 22 0v16z'/><circle cx='16' cy='18' r='4' fill='%23f5b21a'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Mukta:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><a class="brand" href="#">दिव्य दर्शन <span>DivyaDarshan</span></a><p id="count" role="status">Loading shrines…</p></header>
+<main>
+<section id="view" aria-live="polite" tabindex="-1"></section>
+<aside aria-label="Choose a shrine">
+<h2>Choose a shrine</h2>
+<form id="f" onsubmit="return false">
+<div class="wide combo"><label for="q">Shrine</label><input id="q" type="text" role="combobox" aria-expanded="false" aria-controls="opts" aria-autocomplete="list" autocomplete="off" spellcheck="false" placeholder="Select or type to search"><ul id="opts" role="listbox" aria-label="Shrines" hidden></ul></div>
+<label>Deity<select id="g"><option value="">All deities</option></select></label>
+<label>State<select id="s"><option value="">All states</option></select></label>
+</form><div id="list"></div></aside></main>
+<footer>Broadcasts and photos belong to their temples and photographers. DivyaDarshan is not affiliated with any temple.</footer>
+<script src="app.js"></script></body></html>
