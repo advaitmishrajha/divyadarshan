@@ -1,0 +1,1203 @@
+[
+ {
+  "id": "somnath",
+  "name": "Somnath",
+  "deity": "Somnath Mahadev",
+  "group": "Shiva",
+  "place": "Prabhas Patan",
+  "state": "Gujarat",
+  "kind": "sanctum",
+  "channel": "UCT1egsvA08YcdMLiEu1DTRg",
+  "video": null,
+  "site": "https://somnath.org/",
+  "feed": {
+   "video": "4k6uEgto148"
+  }
+ },
+ {
+  "id": "kashi",
+  "name": "Kashi Vishwanath",
+  "deity": "Vishwanath Mahadev",
+  "group": "Shiva",
+  "place": "Varanasi",
+  "state": "Uttar Pradesh",
+  "kind": "sanctum",
+  "channel": "UCdMj2twWfMHXrWgX5oVdoyA",
+  "video": "FpCtE0eZFGc",
+  "site": "https://shrikashivishwanath.org/online/live_darshan",
+  "feed": {
+   "video": "FpCtE0eZFGc"
+  }
+ },
+ {
+  "id": "omkareshwar",
+  "name": "Omkareshwar",
+  "deity": "Omkareshwar Mahadev",
+  "group": "Shiva",
+  "place": "Omkareshwar",
+  "state": "Madhya Pradesh",
+  "kind": "sanctum",
+  "channel": "UCsIZ3yYwCW4316fPX3V-4lg",
+  "video": "P8HipaWj2N4",
+  "site": "https://shriomkareshwar.org",
+  "feed": {
+   "video": "P8HipaWj2N4"
+  }
+ },
+ {
+  "id": "mahakal",
+  "name": "Mahakaleshwar",
+  "deity": "Mahakal",
+  "group": "Shiva",
+  "place": "Ujjain",
+  "state": "Madhya Pradesh",
+  "kind": "sanctum",
+  "channel": "UCEUuwXHmHckwmdANSy4c7Sw",
+  "video": null,
+  "site": "http://mahakaleshwar.nic.in/"
+ },
+ {
+  "id": "siddhivinayak",
+  "name": "Siddhivinayak",
+  "deity": "Ganesha",
+  "group": "Ganesha",
+  "place": "Mumbai",
+  "state": "Maharashtra",
+  "kind": "sanctum",
+  "channel": "UCF9FdiMBENIbM6jb44zWmCQ",
+  "video": "zCP1JtA5EBQ",
+  "site": "https://www.siddhivinayak.org/live-darshan",
+  "feed": {
+   "video": "zCP1JtA5EBQ"
+  }
+ },
+ {
+  "id": "salangpur",
+  "name": "Kashtabhanjan Hanuman",
+  "deity": "Hanuman",
+  "group": "Hanuman",
+  "place": "Salangpur",
+  "state": "Gujarat",
+  "kind": "sanctum",
+  "channel": "UCI1r_MNxzyvUPHyTdWDe4NA",
+  "video": "KomUNKwJu6c",
+  "site": "https://www.salangpurhanumanji.org/",
+  "feed": {
+   "video": "KomUNKwJu6c"
+  }
+ },
+ {
+  "id": "unjha",
+  "name": "Umiya Mata, Unjha",
+  "deity": "Umiya Mata",
+  "group": "Devi",
+  "place": "Unjha",
+  "state": "Gujarat",
+  "kind": "sanctum",
+  "channel": "UCJhH7NV0ArTSUA3r4uXnGCw",
+  "video": null,
+  "site": null,
+  "feed": {
+   "video": "mq6KoVIIhOE"
+  }
+ },
+ {
+  "id": "nainadevi",
+  "name": "Naina Devi",
+  "deity": "Naina Devi",
+  "group": "Devi",
+  "place": "Bilaspur district",
+  "state": "Himachal Pradesh",
+  "kind": "sanctum",
+  "channel": "UCeHrvDbvedJ6b_RPJWmQJFw",
+  "video": null,
+  "site": "http://srinainadevi.com/",
+  "feed": {
+   "video": "XAFRzmPuzcY"
+  }
+ },
+ {
+  "id": "chintpurni",
+  "name": "Chintpurni",
+  "deity": "Chintpurni Mata",
+  "group": "Devi",
+  "place": "Una district",
+  "state": "Himachal Pradesh",
+  "kind": "sanctum",
+  "channel": "UC4G75x5HdLU77x_GG-byhCg",
+  "video": "AIMDPTcizfs",
+  "site": "https://matashrichintpurni.com/",
+  "feed": {
+   "video": "AIMDPTcizfs"
+  }
+ },
+ {
+  "id": "vadtal",
+  "name": "Vadtal Dham",
+  "deity": "Lakshmi Narayan Dev",
+  "group": "Vishnu",
+  "place": "Vadtal",
+  "state": "Gujarat",
+  "kind": "sanctum",
+  "channel": "UC2oaqitUiwcbYPnh9zLR50g",
+  "video": "IIuk2Y9dqHc",
+  "site": "https://www.vadtalmandir.org/home",
+  "recorded": {
+   "video": "I2Jt07cAhmI",
+   "source": "temple",
+   "by": "VADTAL MANDIR",
+   "date": "2026-12",
+   "start": 20
+  }
+ },
+ {
+  "id": "bhurakhiya",
+  "name": "Bhurakhiya Hanuman",
+  "deity": "Hanuman",
+  "group": "Hanuman",
+  "place": "Amreli district",
+  "state": "Gujarat",
+  "kind": "sanctum",
+  "channel": "UCCbUEKaKwY0tF4wvgyhOUVw",
+  "video": "odhyTC8r5WU",
+  "site": null,
+  "feed": {
+   "video": "odhyTC8r5WU"
+  }
+ },
+ {
+  "id": "bhuj",
+  "name": "Swaminarayan Mandir, Bhuj",
+  "deity": "Nar Narayan Dev",
+  "group": "Vishnu",
+  "place": "Bhuj",
+  "state": "Gujarat",
+  "kind": "sanctum",
+  "channel": "UCVItNtUctAknegvmYcMhUQg",
+  "video": "ufB4pijyDUY",
+  "site": "https://www.swaminarayan.faith/daily-darshan/bhuj",
+  "rotates": false,
+  "feed": {
+   "video": "ufB4pijyDUY"
+  }
+ },
+ {
+  "id": "vaikuntha",
+  "name": "ISKCON Vaikuntha Hill",
+  "deity": "Rajadhiraja Govinda",
+  "group": "Vishnu",
+  "place": "Bengaluru",
+  "state": "Karnataka",
+  "kind": "sanctum",
+  "channel": "UCPXnayBvF7ynbG_I3VOTgIg",
+  "video": "pq1fSKRlbc8",
+  "site": "https://www.iskconbangalore.org/live-darshan/",
+  "rotates": true,
+  "feed": {
+   "video": "pq1fSKRlbc8"
+  }
+ },
+ {
+  "id": "iskcon-vrindavan",
+  "name": "ISKCON Krishna Balaram Mandir",
+  "deity": "Krishna and Balaram",
+  "group": "Krishna",
+  "place": "Vrindavan",
+  "state": "Uttar Pradesh",
+  "kind": "sanctum",
+  "channel": "UCAA6IsLVfbHrP1I_lzxv09Q",
+  "video": null,
+  "site": "https://www.iskconvrindavan.com/",
+  "rotates": true,
+  "feed": {
+   "video": "a-LXRrmRcuI"
+  }
+ },
+ {
+  "id": "juhu",
+  "name": "ISKCON Juhu",
+  "deity": "Radha Rasabihari",
+  "group": "Krishna",
+  "place": "Mumbai",
+  "state": "Maharashtra",
+  "kind": "sanctum",
+  "channel": "UC1vJ4RlWSHP6n0xL2G1tkYQ",
+  "video": null,
+  "site": "https://iskconmumbai.com/live",
+  "recorded": {
+   "video": "Ym3vMnzuPkw",
+   "source": "temple",
+   "by": "ISKCON Juhu Mumbai",
+   "date": "2026-12",
+   "start": 300
+  }
+ },
+ {
+  "id": "mayapur",
+  "name": "ISKCON Mayapur",
+  "deity": "Radha Madhava",
+  "group": "Krishna",
+  "place": "Mayapur",
+  "state": "West Bengal",
+  "kind": "sanctum",
+  "channel": "UCypj9Vvizo4cCERfDFIG3zw",
+  "video": null,
+  "site": "https://www.mayapur.com/",
+  "recorded": {
+   "video": "jIQk70dHne0",
+   "source": "temple",
+   "by": "Mayapur TV",
+   "date": "2019-04",
+   "start": 60
+  }
+ },
+ {
+  "id": "bhadaj",
+  "name": "Hare Krishna Mandir",
+  "deity": "Radha Madhav",
+  "group": "Krishna",
+  "place": "Ahmedabad",
+  "state": "Gujarat",
+  "kind": "sanctum",
+  "channel": "UCHiuq2uuSBeoGRtj4QqDvMw",
+  "video": null,
+  "site": "https://harekrishnamandir.org/live",
+  "recorded": {
+   "video": "RaQYH7ugTKE",
+   "source": "temple",
+   "by": "Hare Krishna Mandir",
+   "date": "2026-12",
+   "start": 3600
+  }
+ },
+ {
+  "id": "matanamadh",
+  "name": "Mata no Madh",
+  "deity": "Ashapura Mata",
+  "group": "Devi",
+  "place": "Kutch",
+  "state": "Gujarat",
+  "kind": "sanctum",
+  "channel": "UCqIP0r-pKJw34DExSWXN-gQ",
+  "video": null,
+  "site": "https://matanamadh.org/",
+  "recorded": {
+   "video": "5dKKDRulk7A",
+   "source": "temple",
+   "by": "Matanamadh",
+   "date": "2026-10",
+   "start": 300
+  }
+ },
+ {
+  "id": "khajrana",
+  "name": "Khajrana Ganesh",
+  "deity": "Ganesha",
+  "group": "Ganesha",
+  "place": "Indore",
+  "state": "Madhya Pradesh",
+  "kind": "sanctum",
+  "channel": "UCKulZy7GUcfLE8ZaYi5V_kg",
+  "video": null,
+  "site": "http://www.shreeganeshkhajrana.com/",
+  "recorded": {
+   "video": "kXU8dOgdYRA",
+   "source": "temple",
+   "by": "Khajrana Ganesh Mandir Live Darsha",
+   "date": "2020-07",
+   "start": 60
+  }
+ },
+ {
+  "id": "saptashrungi",
+  "name": "Saptashrungi",
+  "deity": "Saptashrungi Devi",
+  "group": "Devi",
+  "place": "Vani, Nashik district",
+  "state": "Maharashtra",
+  "kind": "sanctum",
+  "channel": "UCV1vRlaiwy2oD7P6-5Ac_Iw",
+  "video": null,
+  "site": "https://www.ssndtonline.org/?p=home/live_darshan",
+  "recorded": {
+   "video": "PUSwmFmSiuQ",
+   "source": "temple",
+   "by": "SHREE SAPTASHRUNG NIWASINI DEVI TRUST",
+   "date": "2026-11",
+   "start": 3600
+  }
+ },
+ {
+  "id": "sanwaliya",
+  "name": "Sanwaliya Seth",
+  "deity": "Sanwaliya Ji (Krishna)",
+  "group": "Krishna",
+  "place": "Chittorgarh district",
+  "state": "Rajasthan",
+  "kind": "sanctum",
+  "channel": "UCgktEvceTyKnDN3w4F8n9Xg",
+  "video": null,
+  "site": "https://shrisanwariyaseth.org",
+  "recorded": {
+   "video": "4HI2axUo8kY",
+   "source": "temple",
+   "by": "Shri Sanwaliya Ji Mandir Mandal",
+   "date": null,
+   "start": 600
+  }
+ },
+ {
+  "id": "vishvumiya",
+  "name": "Vishv Umiyadham",
+  "deity": "Umiya Mata",
+  "group": "Devi",
+  "place": "Ahmedabad",
+  "state": "Gujarat",
+  "kind": "sanctum",
+  "channel": "UCHALi9H6LveN7B3FK1lTrdQ",
+  "video": null,
+  "site": null,
+  "recorded": {
+   "video": "_zUBQoLzX3w",
+   "source": "temple",
+   "by": "Vishv Umiya Foundation",
+   "date": "2026-12",
+   "start": 120
+  }
+ },
+ {
+  "id": "annavaram",
+  "name": "Annavaram",
+  "deity": "Satyanarayana Swami",
+  "group": "Vishnu",
+  "place": "Annavaram",
+  "state": "Andhra Pradesh",
+  "kind": "events",
+  "channel": "UC2m4o6e6TtbEQDj360pqBUw",
+  "video": null,
+  "site": null,
+  "feed": {
+   "video": "WUNnho5bVJg"
+  }
+ },
+ {
+  "id": "dwaraka-tirumala",
+  "name": "Dwaraka Tirumala",
+  "deity": "Venkateswara",
+  "group": "Vishnu",
+  "place": "Dwaraka Tirumala",
+  "state": "Andhra Pradesh",
+  "kind": "events",
+  "channel": "UCq3Gm9-s--yqkOw5E_iC3Cg",
+  "video": null,
+  "site": null,
+  "feed": {
+   "video": "vco96Nti2_0"
+  }
+ },
+ {
+  "id": "kanakadurga",
+  "name": "Kanaka Durga",
+  "deity": "Kanaka Durga",
+  "group": "Devi",
+  "place": "Vijayawada",
+  "state": "Andhra Pradesh",
+  "kind": "events",
+  "channel": "UCh82LJ6iwg68CLTHmy4BX1w",
+  "video": null,
+  "site": null
+ },
+ {
+  "id": "srisailam",
+  "name": "Srisailam",
+  "deity": "Mallikarjuna and Bhramaramba",
+  "group": "Shiva",
+  "place": "Srisailam",
+  "state": "Andhra Pradesh",
+  "kind": "events",
+  "channel": "UCNIzL2dT2gZxQae2LHXvl0A",
+  "video": "Ubhvg5A7F5A",
+  "site": null,
+  "feed": {
+   "video": "Ubhvg5A7F5A"
+  }
+ },
+ {
+  "id": "tirumala",
+  "name": "Tirumala Tirupati",
+  "deity": "Venkateswara",
+  "group": "Vishnu",
+  "place": "Tirumala",
+  "state": "Andhra Pradesh",
+  "kind": "events",
+  "channel": null,
+  "video": "XxdarKTmJ8c",
+  "site": "https://www.tirumala.org/",
+  "feed": {
+   "video": "XxdarKTmJ8c"
+  }
+ },
+ {
+  "id": "kanipakam",
+  "name": "Kanipakam",
+  "deity": "Varasiddhi Vinayaka",
+  "group": "Ganesha",
+  "place": "Kanipakam",
+  "state": "Andhra Pradesh",
+  "kind": "events",
+  "channel": "UCqwX6GoSx3sIfx3UzY1AUig",
+  "video": null,
+  "site": null
+ },
+ {
+  "id": "srikalahasti",
+  "name": "Srikalahasti",
+  "deity": "Kalahasteeswara",
+  "group": "Shiva",
+  "place": "Srikalahasti",
+  "state": "Andhra Pradesh",
+  "kind": "events",
+  "channel": "UCOd6QWk4msomHg1Ijv6r3KQ",
+  "video": null,
+  "site": null
+ },
+ {
+  "id": "mantralayam",
+  "name": "Mantralayam",
+  "deity": "Raghavendra Swami (saint)",
+  "group": "Saint",
+  "place": "Mantralayam",
+  "state": "Andhra Pradesh",
+  "kind": "events",
+  "channel": "UCc3Qt9Uwwg19RnvpEAHUMTA",
+  "video": null,
+  "site": null,
+  "feed": {
+   "video": "ydJSBrKHEcM"
+  }
+ },
+ {
+  "id": "shirdi",
+  "name": "Shirdi",
+  "deity": "Sai Baba (saint)",
+  "group": "Saint",
+  "place": "Shirdi",
+  "state": "Maharashtra",
+  "kind": "link",
+  "site": "https://www.sai.org.in/en/sai-video-popup",
+  "siteChecked": true,
+  "recorded": {
+   "video": "M9Zam20rc_o",
+   "source": "temple",
+   "by": "Shree Saibaba Sansthan Trust",
+   "date": "2025-12",
+   "start": 120
+  }
+ },
+ {
+  "id": "trimbakeshwar",
+  "name": "Trimbakeshwar",
+  "deity": "Trimbakeshwar Mahadev",
+  "group": "Shiva",
+  "place": "Trimbak",
+  "state": "Maharashtra",
+  "kind": "link",
+  "site": "https://trimbakeshwartrust.com/#live-video",
+  "siteChecked": true,
+  "recorded": {
+   "video": "Fl-Xp-9stLY",
+   "source": "broadcaster",
+   "by": "MyGov India",
+   "date": "2021-11",
+   "start": 35
+  }
+ },
+ {
+  "id": "kolhapur",
+  "name": "Mahalakshmi Ambabai",
+  "deity": "Ambabai (Mahalakshmi)",
+  "group": "Devi",
+  "place": "Kolhapur",
+  "state": "Maharashtra",
+  "kind": "link",
+  "site": "https://www.mahalaxmikolhapur.com/shri-ambabai-mahalaxmi-live-darshan.php",
+  "siteChecked": true,
+  "recorded": {
+   "video": "PVVjQrX5_p0",
+   "source": "broadcaster",
+   "by": "Shri Tv Daivam",
+   "date": "2019-10",
+   "start": 2400
+  }
+ },
+ {
+  "id": "dagdusheth",
+  "name": "Dagdusheth Halwai Ganpati",
+  "deity": "Ganesha",
+  "group": "Ganesha",
+  "place": "Pune",
+  "state": "Maharashtra",
+  "kind": "photo",
+  "site": "https://www.dagdushethganpati.com/live-darshan/",
+  "siteChecked": true,
+  "photo": {
+   "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Ganesh_idol_in_Dagdusheth_Halwai_Ganapati_Temple,_Pune.jpg?width=960",
+   "caption": "Ganesha at the Dagdusheth Halwai temple",
+   "credit": "Siddheshnampurkar",
+   "licence": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ganesh_idol_in_Dagdusheth_Halwai_Ganapati_Temple,_Pune.jpg"
+  },
+  "recorded": {
+   "video": "t-z3fAmLZAA",
+   "source": "temple",
+   "by": "Official Shrimant Dagdusheth Halwai Ganpati Trust",
+   "date": "2026-12",
+   "start": 600
+  }
+ },
+ {
+  "id": "jejuri",
+  "name": "Jejuri",
+  "deity": "Khandoba",
+  "group": "Shiva",
+  "place": "Jejuri",
+  "state": "Maharashtra",
+  "kind": "link",
+  "site": "https://www.khandoba.com/front/media/livedarshan",
+  "siteChecked": true,
+  "recorded": {
+   "video": "cVNcB4OD2DU",
+   "source": "temple",
+   "by": "Shree Martand Devsansthan",
+   "date": "2019-09",
+   "start": 0
+  }
+ },
+ {
+  "id": "jyotiba",
+  "name": "Jyotiba",
+  "deity": "Jyotiba",
+  "group": "Other",
+  "place": "Kolhapur district",
+  "state": "Maharashtra",
+  "kind": "link",
+  "site": "http://www.shreejyotiba.com/jyotiba_live_darshan.php?lang=E",
+  "siteChecked": true
+ },
+ {
+  "id": "ganpatipule",
+  "name": "Ganpatipule",
+  "deity": "Ganesha",
+  "group": "Ganesha",
+  "place": "Ganpatipule",
+  "state": "Maharashtra",
+  "kind": "link",
+  "site": "https://www.ganpatipule.co.in/live-aarti.html",
+  "siteChecked": true
+ },
+ {
+  "id": "mumbai-mahalakshmi",
+  "name": "Mahalakshmi, Mumbai",
+  "deity": "Mahalakshmi",
+  "group": "Devi",
+  "place": "Mumbai",
+  "state": "Maharashtra",
+  "kind": "sanctum",
+  "site": "https://mahalakshmi-temple.com/live_darshan.asp",
+  "siteChecked": false,
+  "recorded": {
+   "video": "Moj6qIUtzR0",
+   "source": "named",
+   "by": "Shree Mahalakshmi Mandir Mumbai Official",
+   "date": "2025-01",
+   "start": 3600
+  },
+  "channel": "UCqNGTFK0_nHU2Ldj3ZKScYw",
+  "video": "Tf9nAiK8lFk",
+  "unconfirmed": true,
+  "feed": {
+   "video": "Tf9nAiK8lFk"
+  }
+ },
+ {
+  "id": "pandharpur",
+  "name": "Vitthal Rukmini",
+  "deity": "Vitthal and Rukmini",
+  "group": "Krishna",
+  "place": "Pandharpur",
+  "state": "Maharashtra",
+  "kind": "photo",
+  "site": "https://www.vitthalrukminimandir.org/onlineDarshan.html",
+  "siteChecked": false,
+  "photo": {
+   "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Rakhumai,_Pandharpur_Vitthal_temple.jpg?width=960",
+   "caption": "Rukmini at the Pandharpur temple. We have no licensed photo of Vitthal.",
+   "credit": "Pointn",
+   "licence": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Rakhumai,_Pandharpur_Vitthal_temple.jpg"
+  },
+  "recorded": {
+   "video": "Mm2Bxfh_F-M",
+   "source": "named",
+   "by": "श्री विठ्ठल रुक्मिणी  मंदिर पंढरपूर 🚩",
+   "date": "2026-12",
+   "start": 0
+  }
+ },
+ {
+  "id": "dakor",
+  "name": "Ranchhodraiji",
+  "deity": "Ranchhodrai (Krishna)",
+  "group": "Krishna",
+  "place": "Dakor",
+  "state": "Gujarat",
+  "kind": "sanctum",
+  "site": "https://www.ranchhodraiji.org/LiveDarshan",
+  "siteChecked": true,
+  "recorded": {
+   "video": "wMzvL1qYfho",
+   "source": "named",
+   "by": "Ranchhodraiji Live Darshan Dakor",
+   "date": "2026-12",
+   "start": 3600
+  },
+  "channel": "UCFJGjnmIvcZVNkOggfYKp3A",
+  "unconfirmed": true
+ },
+ {
+  "id": "dwarka",
+  "name": "Dwarkadhish",
+  "deity": "Dwarkadhish (Krishna)",
+  "group": "Krishna",
+  "place": "Dwarka",
+  "state": "Gujarat",
+  "kind": "sanctum",
+  "site": "http://www.dwarkadhish.org/",
+  "siteChecked": false,
+  "recorded": {
+   "video": "LqVYJ54GI4I",
+   "source": "named",
+   "by": "Shri Dwarkadhish Mandir",
+   "date": "2026-09",
+   "start": 8000
+  },
+  "channel": "UCBAvMHZO3BIfMMhOK9LMOYQ",
+  "video": "S9O85500X-Q",
+  "unconfirmed": true,
+  "feed": {
+   "video": "S9O85500X-Q"
+  }
+ },
+ {
+  "id": "jagannath-ahmedabad",
+  "name": "Jagannathji Mandir",
+  "deity": "Jagannath",
+  "group": "Krishna",
+  "place": "Ahmedabad",
+  "state": "Gujarat",
+  "kind": "link",
+  "site": "https://www.jagannathjiahd.org/",
+  "siteChecked": false,
+  "recorded": {
+   "video": "Kzr6PVLiVJM",
+   "source": "public",
+   "by": "NAMASTE",
+   "date": "2023-10",
+   "start": 0
+  }
+ },
+ {
+  "id": "baps-ahmedabad",
+  "name": "BAPS Mandir, Ahmedabad",
+  "deity": "Swaminarayan",
+  "group": "Swaminarayan",
+  "place": "Ahmedabad",
+  "state": "Gujarat",
+  "kind": "link",
+  "site": "https://www.baps.org/Global-Network/India/Ahmedabad/Murti-Darshan.aspx",
+  "siteChecked": false
+ },
+ {
+  "id": "baps-bochasan",
+  "name": "BAPS Mandir, Bochasan",
+  "deity": "Swaminarayan",
+  "group": "Swaminarayan",
+  "place": "Bochasan",
+  "state": "Gujarat",
+  "kind": "link",
+  "site": "https://www.baps.org/Global-Network/India/Bochasan/LiveDarshan.aspx",
+  "siteChecked": false
+ },
+ {
+  "id": "baps-gondal",
+  "name": "BAPS Mandir, Gondal",
+  "deity": "Swaminarayan",
+  "group": "Swaminarayan",
+  "place": "Gondal",
+  "state": "Gujarat",
+  "kind": "link",
+  "site": "https://www.baps.org/Global-Network/India/Gondal/LiveDarshan.aspx",
+  "siteChecked": false,
+  "recorded": {
+   "video": "m7kjFEX4rnE",
+   "source": "public",
+   "by": "PRAMUKH YATRA",
+   "date": "2021-08",
+   "start": 110
+  }
+ },
+ {
+  "id": "baps-sarangpur",
+  "name": "BAPS Mandir, Sarangpur",
+  "deity": "Swaminarayan",
+  "group": "Swaminarayan",
+  "place": "Sarangpur",
+  "state": "Gujarat",
+  "kind": "link",
+  "site": "https://www.baps.org/Global-Network/India/Sarangpur/LiveDarshan.aspx",
+  "siteChecked": false
+ },
+ {
+  "id": "baps-mumbai",
+  "name": "BAPS Mandir, Mumbai",
+  "deity": "Swaminarayan",
+  "group": "Swaminarayan",
+  "place": "Mumbai",
+  "state": "Maharashtra",
+  "kind": "link",
+  "site": "https://www.baps.org/Global-Network/India/Mumbai/LiveDarshan.aspx",
+  "siteChecked": false
+ },
+ {
+  "id": "govinddevji",
+  "name": "Govind Dev Ji",
+  "deity": "Govind Dev (Krishna)",
+  "group": "Krishna",
+  "place": "Jaipur",
+  "state": "Rajasthan",
+  "kind": "link",
+  "site": "http://govinddevji.net/",
+  "siteChecked": false
+ },
+ {
+  "id": "motidungri",
+  "name": "Moti Dungri Ganesh",
+  "deity": "Ganesha",
+  "group": "Ganesha",
+  "place": "Jaipur",
+  "state": "Rajasthan",
+  "kind": "link",
+  "site": "https://www.motidungri.com/live.html",
+  "siteChecked": false,
+  "recorded": {
+   "video": "55Bp1C6Un1E",
+   "source": "public",
+   "by": "NewsTalks Live",
+   "date": "2019-07",
+   "start": 270
+  }
+ },
+ {
+  "id": "khatu",
+  "name": "Khatu Shyam",
+  "deity": "Shyam Baba",
+  "group": "Krishna",
+  "place": "Khatu",
+  "state": "Rajasthan",
+  "kind": "link",
+  "site": "https://www.shrishyammandir.com/",
+  "siteChecked": true,
+  "recorded": {
+   "video": "IoynD7q9ooM",
+   "source": "temple",
+   "by": "श्री श्याम दर्शन - खाटूश्यामजी",
+   "date": "2026-12",
+   "start": 420
+  }
+ },
+ {
+  "id": "maihar",
+  "name": "Maa Sharda",
+  "deity": "Sharda Mata",
+  "group": "Devi",
+  "place": "Maihar",
+  "state": "Madhya Pradesh",
+  "kind": "link",
+  "site": "https://maashardalive.com/Home#live-darshan",
+  "siteChecked": true
+ },
+ {
+  "id": "dongargarh",
+  "name": "Maa Bamleshwari",
+  "deity": "Bamleshwari Devi",
+  "group": "Devi",
+  "place": "Dongargarh",
+  "state": "Chhattisgarh",
+  "kind": "link",
+  "site": "https://live.bamleshwari.org/",
+  "siteChecked": true,
+  "photo": {
+   "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Maa_Bamleshwari_Devi.jpg?width=960",
+   "caption": "The photographer identifies this as Maa Bamleshwari, Dongargarh",
+   "credit": "Gyanchand H. Garhwani",
+   "licence": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Maa_Bamleshwari_Devi.jpg"
+  }
+ },
+ {
+  "id": "shiroda",
+  "name": "Kamakshi, Shiroda",
+  "deity": "Kamakshi",
+  "group": "Devi",
+  "place": "Shiroda",
+  "state": "Goa",
+  "kind": "link",
+  "site": "https://www.shreekamakshisaunsthan.org/web-cast",
+  "siteChecked": true,
+  "recorded": {
+   "video": "_MbFTnEfMvM",
+   "source": "public",
+   "by": "rohit pagi",
+   "date": "2022-10",
+   "start": 260
+  }
+ },
+ {
+  "id": "ayodhya",
+  "name": "Ram Mandir",
+  "deity": "Ram Lalla",
+  "group": "Rama",
+  "place": "Ayodhya",
+  "state": "Uttar Pradesh",
+  "kind": "photo",
+  "site": "https://srjbtkshetra.org/",
+  "siteChecked": false,
+  "photo": {
+   "src": "https://commons.wikimedia.org/wiki/Special:FilePath/PM_at_the_Pran_Pratishtha_ceremony_of_Shree_Ram_Janmaboomi_Temple_in_Ayodhya,_Uttar_Pradesh_on_January_22,_2024_(cropped).jpg?width=960",
+   "caption": "Ram Lalla at the consecration, 22 January 2024",
+   "credit": "Prime Minister's Office",
+   "licence": "GODL-India",
+   "page": "https://commons.wikimedia.org/wiki/File:PM_at_the_Pran_Pratishtha_ceremony_of_Shree_Ram_Janmaboomi_Temple_in_Ayodhya,_Uttar_Pradesh_on_January_22,_2024_(cropped).jpg"
+  },
+  "recorded": {
+   "video": "I4QwQ2nE5z0",
+   "source": "broadcaster",
+   "by": "Doordarshan National",
+   "date": "2026-12",
+   "start": 300
+  }
+ },
+ {
+  "id": "puri",
+  "name": "Jagannath Temple",
+  "deity": "Jagannath, Balabhadra and Subhadra",
+  "group": "Krishna",
+  "place": "Puri",
+  "state": "Odisha",
+  "kind": "none",
+  "reason": "The official channel was not broadcasting, and we found no licensed photo.",
+  "site": null,
+  "recorded": {
+   "video": "Jxb9xFOwxMY",
+   "source": "temple",
+   "by": "Shree Jagannatha Temple Administration, Puri",
+   "date": "2026-11",
+   "start": 10,
+   "note": "This shows Patitapabana, the Jagannath image at the temple gate, not the deities in the garbha griha."
+  }
+ },
+ {
+  "id": "vaishno",
+  "name": "Vaishno Devi",
+  "deity": "Vaishno Devi",
+  "group": "Devi",
+  "place": "Katra",
+  "state": "Jammu and Kashmir",
+  "kind": "none",
+  "reason": "The shrine board offers live darshan on its own site, but the site blocked our check.",
+  "site": "https://www.maavaishnodevi.org/",
+  "recorded": {
+   "video": "voE-L_9QH18",
+   "source": "broadcaster",
+   "by": "Shraddha MH ONE",
+   "date": "2026-12",
+   "start": 60,
+   "note": "This shows the aarti at the Bhawan, not the pindis in the cave."
+  }
+ },
+ {
+  "id": "badrinath",
+  "name": "Badrinath",
+  "deity": "Badri Vishal (Vishnu)",
+  "group": "Vishnu",
+  "place": "Badrinath",
+  "state": "Uttarakhand",
+  "kind": "none",
+  "reason": "The temple committee’s channel was not broadcasting.",
+  "site": null
+ },
+ {
+  "id": "kedarnath",
+  "name": "Kedarnath",
+  "deity": "Kedarnath Mahadev",
+  "group": "Shiva",
+  "place": "Kedarnath",
+  "state": "Uttarakhand",
+  "kind": "none",
+  "reason": "The temple committee’s channel was not broadcasting.",
+  "site": null
+ },
+ {
+  "id": "ambaji",
+  "name": "Ambaji",
+  "deity": "Amba Mata",
+  "group": "Devi",
+  "place": "Ambaji",
+  "state": "Gujarat",
+  "kind": "none",
+  "reason": "The official channel was not broadcasting.",
+  "site": null,
+  "recorded": {
+   "video": "9If_8ALNWnE",
+   "source": "temple",
+   "by": "Ambaji Temple Official",
+   "date": "2020-03",
+   "start": 1000
+  }
+ },
+ {
+  "id": "bankebihari",
+  "name": "Banke Bihari",
+  "deity": "Banke Bihari (Krishna)",
+  "group": "Krishna",
+  "place": "Vrindavan",
+  "state": "Uttar Pradesh",
+  "kind": "none",
+  "reason": "Live darshan has been reported, but we could not confirm which channel is official.",
+  "site": null,
+  "recorded": {
+   "video": "kbycQnXlWLg",
+   "source": "named",
+   "by": "Thakurji Shri Banke Bihari ji",
+   "date": "2026-12",
+   "start": 30
+  }
+ },
+ {
+  "id": "sabarimala",
+  "name": "Sabarimala",
+  "deity": "Ayyappa",
+  "group": "Other",
+  "place": "Sabarimala",
+  "state": "Kerala",
+  "kind": "none",
+  "reason": "The official channel was not broadcasting.",
+  "site": null
+ },
+ {
+  "id": "rameswaram",
+  "name": "Rameswaram",
+  "deity": "Ramanathaswamy",
+  "group": "Shiva",
+  "place": "Rameswaram",
+  "state": "Tamil Nadu",
+  "kind": "none",
+  "reason": "We found no online darshan on the temple’s official site.",
+  "site": null
+ },
+ {
+  "id": "madurai",
+  "name": "Meenakshi Amman",
+  "deity": "Meenakshi",
+  "group": "Devi",
+  "place": "Madurai",
+  "state": "Tamil Nadu",
+  "kind": "none",
+  "reason": "We found no online darshan on the temple’s official site.",
+  "site": null
+ },
+ {
+  "id": "palani",
+  "name": "Palani",
+  "deity": "Murugan",
+  "group": "Murugan",
+  "place": "Palani",
+  "state": "Tamil Nadu",
+  "kind": "none",
+  "reason": "We found no online darshan on the temple’s official site.",
+  "site": null
+ },
+ {
+  "id": "tiruvannamalai",
+  "name": "Arunachaleswarar",
+  "deity": "Annamalaiyar",
+  "group": "Shiva",
+  "place": "Tiruvannamalai",
+  "state": "Tamil Nadu",
+  "kind": "none",
+  "reason": "We found no online darshan on the temple’s official site.",
+  "site": null
+ },
+ {
+  "id": "guruvayur",
+  "name": "Guruvayur",
+  "deity": "Guruvayurappan (Krishna)",
+  "group": "Krishna",
+  "place": "Guruvayur",
+  "state": "Kerala",
+  "kind": "none",
+  "reason": "We found no online darshan on the temple’s official site.",
+  "site": null
+ },
+ {
+  "id": "padmanabha",
+  "name": "Padmanabhaswamy",
+  "deity": "Padmanabha",
+  "group": "Vishnu",
+  "place": "Thiruvananthapuram",
+  "state": "Kerala",
+  "kind": "none",
+  "reason": "We found no online darshan on the temple’s official site.",
+  "site": null
+ },
+ {
+  "id": "baidyanath",
+  "name": "Baidyanath",
+  "deity": "Baidyanath Mahadev",
+  "group": "Shiva",
+  "place": "Deoghar",
+  "state": "Jharkhand",
+  "kind": "none",
+  "reason": "We found no online darshan on the temple’s official site.",
+  "site": null
+ },
+ {
+  "id": "kamakhya",
+  "name": "Kamakhya",
+  "deity": "Kamakhya Devi",
+  "group": "Devi",
+  "place": "Guwahati",
+  "state": "Assam",
+  "kind": "none",
+  "reason": "We found no online darshan on the temple’s official site.",
+  "site": null
+ },
+ {
+  "id": "nathdwara",
+  "name": "Shrinathji",
+  "deity": "Shrinathji (Krishna)",
+  "group": "Krishna",
+  "place": "Nathdwara",
+  "state": "Rajasthan",
+  "kind": "none",
+  "reason": "We found no online darshan on the temple’s official site.",
+  "site": null,
+  "photo": {
+   "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Krishna_as_Shrinathji,_a_19th-century_watercolor_in_Nathdwara_style.jpg?width=960",
+   "caption": "A 19th-century painting of Shrinathji",
+   "credit": "Unknown authorUnknown author",
+   "licence": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Krishna_as_Shrinathji,_a_19th-century_watercolor_in_Nathdwara_style.jpg",
+   "type": "painting"
+  }
+ },
+ {
+  "id": "bhadrachalam",
+  "name": "Bhadrachalam",
+  "deity": "Rama",
+  "group": "Rama",
+  "place": "Bhadrachalam",
+  "state": "Telangana",
+  "kind": "none",
+  "reason": "We found no online darshan on the temple’s official site.",
+  "site": null
+ },
+ {
+  "id": "tuljapur",
+  "name": "Tulja Bhavani",
+  "deity": "Tulja Bhavani",
+  "group": "Devi",
+  "place": "Tuljapur",
+  "state": "Maharashtra",
+  "kind": "none",
+  "reason": "The official darshan page no longer exists.",
+  "site": null,
+  "recorded": {
+   "video": "3ODQjCNkMFI",
+   "source": "temple",
+   "by": "Shri Tuljabhavani Temple Trust, Tuljapur",
+   "date": "2026-10",
+   "start": 0
+  }
+ },
+ {
+  "id": "mumbadevi",
+  "name": "Mumbadevi",
+  "deity": "Mumba Devi",
+  "group": "Devi",
+  "place": "Mumbai",
+  "state": "Maharashtra",
+  "kind": "link",
+  "reason": "The official darshan page no longer exists.",
+  "site": "https://www.youtube.com/watch?v=e_xIAhIPdOs",
+  "siteChecked": true
+ },
+ {
+  "id": "thawe",
+  "name": "Thawe Durga",
+  "deity": "Durga",
+  "group": "Devi",
+  "place": "Thawe",
+  "state": "Bihar",
+  "kind": "none",
+  "reason": "The official darshan page no longer exists.",
+  "site": null
+ },
+ {
+  "id": "tripurasundari",
+  "name": "Tripura Sundari",
+  "deity": "Tripura Sundari",
+  "group": "Devi",
+  "place": "Udaipur",
+  "state": "Tripura",
+  "kind": "none",
+  "reason": "The official channel’s last darshan we found is from 2022.",
+  "site": null
+ },
+ {
+  "id": "ratanpur",
+  "name": "Mahamaya Devi",
+  "deity": "Mahamaya",
+  "group": "Devi",
+  "place": "Ratanpur",
+  "state": "Chhattisgarh",
+  "kind": "none",
+  "reason": "The official channel’s last darshan we found is from 2023.",
+  "site": null,
+  "recorded": {
+   "video": "WbqYTkQe3yo",
+   "source": "temple",
+   "by": "mahamaya devi ratanpur",
+   "date": "2023-04",
+   "start": 1200
+  }
+ },
+ {
+  "id": "mandsaur",
+  "name": "Pashupatinath, Mandsaur",
+  "deity": "Pashupatinath",
+  "group": "Shiva",
+  "place": "Mandsaur",
+  "state": "Madhya Pradesh",
+  "kind": "none",
+  "reason": "The official channel was not broadcasting.",
+  "site": null,
+  "recorded": {
+   "video": "_xTlxJiCnlU",
+   "source": "public",
+   "by": "Vicky bhawnani",
+   "date": "2019-07",
+   "start": 20
+  }
+ }
+]
